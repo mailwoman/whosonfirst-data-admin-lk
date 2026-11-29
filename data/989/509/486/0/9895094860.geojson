@@ -9,6 +9,18 @@
     "geom:bbox":"80.778202,6.297704,81.636608,7.613972",
     "geom:latitude":6.882877,
     "geom:longitude":81.21754,
+    "gn:admin1_code":"35",
+    "gn:asciiname":"Province of Uva",
+    "gn:country_code":"LK",
+    "gn:dem":666,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":1225265,
+    "gn:latitude":6.98472,
+    "gn:longitude":81.05639,
+    "gn:modification_date":"2026-04-16",
+    "gn:name":"Province of Uva",
+    "gn:timezone":"Asia/Colombo",
     "iso:country":"LK",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The union of the Who's On First region records Badulla (85673801), M\u014f\u1e47ar\u0101gala (85673803). A record is assigned to the first-level division GeoNames files the populated places inside its boundary under. For each of the 25 records, at least 89 percent of those places are under one division.",
             "property":"geometry"
+        },
+        {
+            "citation":"GeoNames row 1225265: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1225265"
         }
     ],
     "mz:hierarchy_label":1,
@@ -60,7 +77,7 @@
         }
     ],
     "wof:id":9895094860,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1795932833,
     "wof:name":"Uva Province",
     "wof:parent_id":85632313,
     "wof:placetype":"macroregion",

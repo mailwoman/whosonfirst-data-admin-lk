@@ -9,6 +9,18 @@
     "geom:bbox":"80.756156,6.508267,81.880386,8.989754",
     "geom:latitude":7.746784,
     "geom:longitude":81.408752,
+    "gn:admin1_code":"37",
+    "gn:asciiname":"Eastern Province",
+    "gn:country_code":"LK",
+    "gn:dem":5,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":8133521,
+    "gn:latitude":8.60614,
+    "gn:longitude":81.20201,
+    "gn:modification_date":"2026-04-16",
+    "gn:name":"Eastern Province",
+    "gn:timezone":"Asia/Colombo",
     "iso:country":"LK",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The union of the Who's On First region records Amp\u0101ra (85673733), Ma\u1e0dakalapuva (85673737), Triku\u1e47\u0101malaya (85673747). A record is assigned to the first-level division GeoNames files the populated places inside its boundary under. For each of the 25 records, at least 89 percent of those places are under one division.",
             "property":"geometry"
+        },
+        {
+            "citation":"GeoNames row 8133521: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/8133521"
         }
     ],
     "mz:hierarchy_label":1,
@@ -60,7 +77,7 @@
         }
     ],
     "wof:id":9895094857,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1795932833,
     "wof:name":"Eastern Province",
     "wof:parent_id":85632313,
     "wof:placetype":"macroregion",

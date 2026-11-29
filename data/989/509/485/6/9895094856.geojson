@@ -9,6 +9,18 @@
     "geom:bbox":"79.652031,8.522652,80.963722,9.832084",
     "geom:latitude":9.134855,
     "geom:longitude":80.345157,
+    "gn:admin1_code":"38",
+    "gn:asciiname":"Northern Province",
+    "gn:country_code":"LK",
+    "gn:dem":63,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":7671049,
+    "gn:latitude":9.16667,
+    "gn:longitude":80.41667,
+    "gn:modification_date":"2026-04-16",
+    "gn:name":"Northern Province",
+    "gn:timezone":"Asia/Colombo",
     "iso:country":"LK",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The union of the Who's On First region records Vavuniy\u0101va (85673757), Mann\u0101rama (85673761), Mulativ (85673765), Y\u0101panaya (85673769), Kilin\u014fchchi (85673773). A record is assigned to the first-level division GeoNames files the populated places inside its boundary under. For each of the 25 records, at least 89 percent of those places are under one division.",
             "property":"geometry"
+        },
+        {
+            "citation":"GeoNames row 7671049: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/7671049"
         }
     ],
     "mz:hierarchy_label":1,
@@ -60,7 +77,7 @@
         }
     ],
     "wof:id":9895094856,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1795932833,
     "wof:name":"Northern Province",
     "wof:parent_id":85632313,
     "wof:placetype":"macroregion",

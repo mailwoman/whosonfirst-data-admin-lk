@@ -9,6 +9,18 @@
     "geom:bbox":"79.695389,7.256488,80.577423,8.572059",
     "geom:latitude":7.786291,
     "geom:longitude":80.110155,
+    "gn:admin1_code":"32",
+    "gn:asciiname":"North Western Province",
+    "gn:country_code":"LK",
+    "gn:dem":62,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":1232860,
+    "gn:latitude":7.75,
+    "gn:longitude":80.16667,
+    "gn:modification_date":"2026-04-16",
+    "gn:name":"North Western Province",
+    "gn:timezone":"Asia/Colombo",
     "iso:country":"LK",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The union of the Who's On First region records Kuru\u1e47\u00e6gala (85673777), Puttalama (85673779). A record is assigned to the first-level division GeoNames files the populated places inside its boundary under. For each of the 25 records, at least 89 percent of those places are under one division.",
             "property":"geometry"
+        },
+        {
+            "citation":"GeoNames row 1232860: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1232860"
         }
     ],
     "mz:hierarchy_label":1,
@@ -60,7 +77,7 @@
         }
     ],
     "wof:id":9895094858,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1795932833,
     "wof:name":"North Western Province",
     "wof:parent_id":85632313,
     "wof:placetype":"macroregion",
