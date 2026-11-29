@@ -9,6 +9,18 @@
     "geom:bbox":"79.816803,6.327663,80.380548,7.330748",
     "geom:latitude":6.833956,
     "geom:longitude":80.066055,
+    "gn:admin1_code":"36",
+    "gn:asciiname":"Western Province",
+    "gn:country_code":"LK",
+    "gn:dem":17,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":1223421,
+    "gn:latitude":6.83333,
+    "gn:longitude":80.08333,
+    "gn:modification_date":"2026-04-16",
+    "gn:name":"Western Province",
+    "gn:timezone":"Asia/Colombo",
     "iso:country":"LK",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The union of the Who's On First region records K\u014f\u1e37amba (85673811), Gampaha (85673815), Ka\u1e37utara (85673819). A record is assigned to the first-level division GeoNames files the populated places inside its boundary under. For each of the 25 records, at least 89 percent of those places are under one division.",
             "property":"geometry"
+        },
+        {
+            "citation":"GeoNames row 1223421: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1223421"
         }
     ],
     "mz:hierarchy_label":1,
@@ -60,7 +77,7 @@
         }
     ],
     "wof:id":9895094853,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1795932833,
     "wof:name":"Western Province",
     "wof:parent_id":85632313,
     "wof:placetype":"macroregion",

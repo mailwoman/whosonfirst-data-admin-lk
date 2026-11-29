@@ -9,6 +9,18 @@
     "geom:bbox":"80.150923,6.228478,80.951912,7.396812",
     "geom:latitude":6.760998,
     "geom:longitude":80.490962,
+    "gn:admin1_code":"33",
+    "gn:asciiname":"Sabaragamuwa Province",
+    "gn:country_code":"LK",
+    "gn:dem":525,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":1228435,
+    "gn:latitude":6.75,
+    "gn:longitude":80.5,
+    "gn:modification_date":"2026-04-16",
+    "gn:name":"Sabaragamuwa Province",
+    "gn:timezone":"Asia/Colombo",
     "iso:country":"LK",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The union of the Who's On First region records Ratnapura (85673785), K\u00e6galla (85673807). A record is assigned to the first-level division GeoNames files the populated places inside its boundary under. For each of the 25 records, at least 89 percent of those places are under one division.",
             "property":"geometry"
+        },
+        {
+            "citation":"GeoNames row 1228435: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1228435"
         }
     ],
     "mz:hierarchy_label":1,
@@ -60,7 +77,7 @@
         }
     ],
     "wof:id":9895094861,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1795932833,
     "wof:name":"Sabaragamuwa Province",
     "wof:parent_id":85632313,
     "wof:placetype":"macroregion",
