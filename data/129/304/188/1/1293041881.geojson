@@ -26,6 +26,12 @@
     "lbl:bbox":"80.7481,6.1115,80.7881,6.1515",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8836723545741: \"c5c5b018-f15b-4b23-a061-7e76ccc7733f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7624665
+        "gn:id":7624665,
+        "ovtr:id":"c5c5b018-f15b-4b23-a061-7e76ccc7733f"
     },
     "wof:country":"LK",
     "wof:geomhash":"41405214dfec0abd1e2b02ef29d99c9a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293041881,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Potuwewa",
     "wof:parent_id":1092067739,
     "wof:placetype":"locality",

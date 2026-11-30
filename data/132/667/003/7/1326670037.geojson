@@ -26,6 +26,12 @@
     "lbl:bbox":"79.934,6.8191,79.974,6.8591",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8850814862825: \"d572cb9a-d324-4a6c-9c51-e4b3365d9dc7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1246905
+        "gn:id":1246905,
+        "ovtr:id":"d572cb9a-d324-4a6c-9c51-e4b3365d9dc7"
     },
     "wof:country":"LK",
     "wof:geomhash":"4520d1e862fd9fb04a299a7da2c369ab",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1326670037,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Erewwela East",
     "wof:parent_id":1092060885,
     "wof:placetype":"locality",

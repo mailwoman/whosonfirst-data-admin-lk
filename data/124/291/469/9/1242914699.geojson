@@ -26,6 +26,12 @@
     "lbl:bbox":"80.6666,6.416,80.7066,6.456",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8867513461078: \"88f28ca7-97ea-4817-b660-6278ad88a534\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1223075
+        "gn:id":1223075,
+        "ovtr:id":"88f28ca7-97ea-4817-b660-6278ad88a534"
     },
     "wof:country":"LK",
     "wof:geomhash":"a3404be672ef67b0ef5a814c57c99e76",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1242914699,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wistarakanda",
     "wof:parent_id":1092061085,
     "wof:placetype":"locality",

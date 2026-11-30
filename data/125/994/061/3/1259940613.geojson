@@ -26,6 +26,12 @@
     "lbl:bbox":"80.2269,8.5033,80.2669,8.5433",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8707863902819: \"d83766cf-79e9-4958-951b-f2f63367c600\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7440560
+        "gn:id":7440560,
+        "ovtr:id":"d83766cf-79e9-4958-951b-f2f63367c600"
     },
     "wof:country":"LK",
     "wof:geomhash":"91149a1b4361b7d360734b0e746720e8",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259940613,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sandamaleliya",
     "wof:parent_id":1092062291,
     "wof:placetype":"locality",

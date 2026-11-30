@@ -26,6 +26,12 @@
     "lbl:bbox":"81.1186,6.7843,81.1586,6.8243",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8594976371957: \"c9d330d7-7207-4c84-9385-a197465273f1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1227757
+        "gn:id":1227757,
+        "ovtr:id":"c9d330d7-7207-4c84-9385-a197465273f1"
     },
     "wof:country":"LK",
     "wof:geomhash":"a530210316f53da6d26973afbb970310",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243316969,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Siyambalagune",
     "wof:parent_id":1092068087,
     "wof:placetype":"locality",

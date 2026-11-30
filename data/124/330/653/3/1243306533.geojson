@@ -26,6 +26,12 @@
     "lbl:bbox":"80.346,9.5606,80.386,9.6006",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8978158353602: \"c738938c-d94a-4d67-b1dd-7261112a77e4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1227631
+        "gn:id":1227631,
+        "ovtr:id":"c738938c-d94a-4d67-b1dd-7261112a77e4"
     },
     "wof:country":"LK",
     "wof:geomhash":"cc609fa3dcdb48a5c927ca7f42634d68",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243306533,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Soranpattu",
     "wof:parent_id":1092064543,
     "wof:placetype":"locality",

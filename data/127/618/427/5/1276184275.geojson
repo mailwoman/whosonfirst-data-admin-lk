@@ -26,6 +26,12 @@
     "lbl:bbox":"80.1705,7.3539,80.2105,7.3939",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8577877280261: \"b0e8d492-8598-428b-a379-010cfaac8ffc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1223173
+        "gn:id":1223173,
+        "ovtr:id":"b0e8d492-8598-428b-a379-010cfaac8ffc"
     },
     "wof:country":"LK",
     "wof:geomhash":"60ccd77beb254d2344b0d06b43e407be",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276184275,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wilgamuwa",
     "wof:parent_id":1092063885,
     "wof:placetype":"locality",

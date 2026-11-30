@@ -26,6 +26,12 @@
     "lbl:bbox":"80.0002,7.6412,80.0402,7.6812",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8902800170496: \"f41f271d-8836-4b3b-8bef-84fad7996e0b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1236332
+        "gn:id":1236332,
+        "ovtr:id":"f41f271d-8836-4b3b-8bef-84fad7996e0b"
     },
     "wof:country":"LK",
     "wof:geomhash":"a61f904e3a7eb625fbe43ea388c29a68",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343711057,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Manalembuwa",
     "wof:parent_id":1092057161,
     "wof:placetype":"locality",

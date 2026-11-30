@@ -27,6 +27,12 @@
     "lbl:bbox":"80.49667,8.19667,80.53667,8.23667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8484886554029: \"7b4d43d8-549d-4106-b2c2-e768db9fda63\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1226408
+        "gn:id":1226408,
+        "ovtr:id":"7b4d43d8-549d-4106-b2c2-e768db9fda63"
     },
     "wof:country":"LK",
     "wof:geomhash":"b30b08dd66aa0e301040495e5a50e048",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1309955911,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tirappane",
     "wof:parent_id":1092066739,
     "wof:placetype":"locality",

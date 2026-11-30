@@ -26,6 +26,12 @@
     "lbl:bbox":"80.4571,6.717,80.4971,6.757",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8874282419798: \"d2a14602-ca70-466e-99e7-c5ed714f09a9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8305134
+        "gn:id":8305134,
+        "ovtr:id":"d2a14602-ca70-466e-99e7-c5ed714f09a9"
     },
     "wof:country":"LK",
     "wof:geomhash":"e073e98991f92af8ec207a889d343def",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209864719,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ratganga",
     "wof:parent_id":1092065839,
     "wof:placetype":"locality",

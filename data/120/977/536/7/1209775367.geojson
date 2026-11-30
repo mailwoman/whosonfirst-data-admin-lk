@@ -26,6 +26,12 @@
     "lbl:bbox":"80.46333,7.69667,80.50333,7.73667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8910919463034: \"f99718bd-6f65-4b41-ba4f-04119ca0ab34\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1234644
+        "gn:id":1234644,
+        "ovtr:id":"f99718bd-6f65-4b41-ba4f-04119ca0ab34"
     },
     "wof:country":"LK",
     "wof:geomhash":"f72c9622eecc02e9f13360f7f1f95490",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209775367,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Moraththa",
     "wof:parent_id":1092059525,
     "wof:placetype":"locality",

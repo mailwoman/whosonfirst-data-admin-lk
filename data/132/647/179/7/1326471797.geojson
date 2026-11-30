@@ -26,6 +26,12 @@
     "lbl:bbox":"80.8523,6.6035,80.8923,6.6435",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8797429685444: \"7ceb6fea-38eb-4a3b-9c72-4a9f21284006\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7620940
+        "gn:id":7620940,
+        "ovtr:id":"7ceb6fea-38eb-4a3b-9c72-4a9f21284006"
     },
     "wof:country":"LK",
     "wof:geomhash":"09a735585c5f3f2a8a344d5725ffb7bb",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1326471797,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kuragala",
     "wof:parent_id":1092056887,
     "wof:placetype":"locality",

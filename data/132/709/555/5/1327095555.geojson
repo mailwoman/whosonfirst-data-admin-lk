@@ -26,6 +26,12 @@
     "lbl:bbox":"80.5793,7.1477,80.6193,7.1877",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8551959204854: \"178dc64d-27af-436b-9703-81c91abc01f7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1223298
+        "gn:id":1223298,
+        "ovtr:id":"178dc64d-27af-436b-9703-81c91abc01f7"
     },
     "wof:country":"LK",
     "wof:geomhash":"d0798c59926dadc1bb908bf2729eafeb",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1327095555,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wewatenna",
     "wof:parent_id":1092058013,
     "wof:placetype":"locality",

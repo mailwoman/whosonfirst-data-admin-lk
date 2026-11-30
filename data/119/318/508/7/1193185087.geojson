@@ -26,6 +26,12 @@
     "lbl:bbox":"80.31333,9.41333,80.35333,9.45333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8064560416553: \"d7a1ef2a-8693-4b60-9929-d9daf1f70369\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1238184
+        "gn:id":1238184,
+        "ovtr:id":"d7a1ef2a-8693-4b60-9929-d9daf1f70369"
     },
     "wof:country":"LK",
     "wof:geomhash":"ea389ef4078169ed680e3fab4e1de70d",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1193185087,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kunchupparantan",
     "wof:parent_id":1092060465,
     "wof:placetype":"locality",

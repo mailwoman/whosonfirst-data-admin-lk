@@ -27,6 +27,12 @@
     "lbl:bbox":"80.84639,7.89639,80.88639,7.93639",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8536930726035: \"5f95385c-10de-47c7-ad58-37065ac50114\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1239504
+        "gn:id":1239504,
+        "ovtr:id":"5f95385c-10de-47c7-ad58-37065ac50114"
     },
     "wof:country":"LK",
     "wof:geomhash":"7eb566d16b9638eee72deef331c9ad9e",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1226403049,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Konduruwawa",
     "wof:parent_id":1092058177,
     "wof:placetype":"locality",

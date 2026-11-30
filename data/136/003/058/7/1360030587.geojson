@@ -27,6 +27,12 @@
     "lbl:bbox":"80.59667,7.68,80.63667,7.72",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8162355003681: \"172e01e2-6150-45ab-be41-502ea9ac16ea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1235327
+        "gn:id":1235327,
+        "ovtr:id":"172e01e2-6150-45ab-be41-502ea9ac16ea"
     },
     "wof:country":"LK",
     "wof:geomhash":"ceccd6fb1f226e25a9876db9c38082ea",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1360030587,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Melpitiya",
     "wof:parent_id":1092063949,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"80.2102,6.9437,80.2502,6.9837",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8773582860702: \"90890124-6361-4eb1-b974-a6d45c370683\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7473986
+        "gn:id":7473986,
+        "ovtr:id":"90890124-6361-4eb1-b974-a6d45c370683"
     },
     "wof:country":"LK",
     "wof:geomhash":"ba0d226e8fe36f3738f9381d0b281d18",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1193078121,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ihala Thalduwa",
     "wof:parent_id":1092057621,
     "wof:placetype":"locality",

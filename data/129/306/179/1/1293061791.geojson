@@ -27,6 +27,12 @@
     "lbl:bbox":"81.06333,7.84667,81.10333,7.88667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8681783412796: \"56a58f48-de44-4264-b33c-3fb0a14cd125\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1243839
+        "gn:id":1243839,
+        "ovtr:id":"56a58f48-de44-4264-b33c-3fb0a14cd125"
     },
     "wof:country":"LK",
     "wof:geomhash":"5b2908ccc8573dbff9292dc29e812c08",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293061791,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Horiwila",
     "wof:parent_id":1092057891,
     "wof:placetype":"locality",

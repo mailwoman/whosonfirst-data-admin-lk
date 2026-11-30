@@ -26,6 +26,12 @@
     "lbl:bbox":"80.94667,7.49667,80.98667,7.53667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8881846019458: \"2a55dc2a-6698-4e6c-bf1e-7bf6594943f3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,6 +46,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1244430,
+        "ovtr:id":"2a55dc2a-6698-4e6c-bf1e-7bf6594943f3",
         "wk:page":"Hembarawa"
     },
     "wof:country":"LK",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343608635,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hembarawa",
     "wof:parent_id":1092068161,
     "wof:placetype":"locality",

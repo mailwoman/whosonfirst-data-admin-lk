@@ -26,6 +26,12 @@
     "lbl:bbox":"79.9925,7.6726,80.0325,7.7126",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8413841939247: \"35056cc9-351b-405d-be1e-9f8849c957b3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1223546
+        "gn:id":1223546,
+        "ovtr:id":"35056cc9-351b-405d-be1e-9f8849c957b3"
     },
     "wof:country":"LK",
     "wof:geomhash":"a1f67e24d1ecd5ca0d5093b3fe591bd6",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259442587,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Welpothuwewa",
     "wof:parent_id":1092061057,
     "wof:placetype":"locality",

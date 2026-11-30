@@ -26,6 +26,12 @@
     "lbl:bbox":"80.6396,6.3785,80.6796,6.4185",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8449262678290: \"879cc05f-6c5c-4bac-8d23-c6a0dfcaa508\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1233414
+        "gn:id":1233414,
+        "ovtr:id":"879cc05f-6c5c-4bac-8d23-c6a0dfcaa508"
     },
     "wof:country":"LK",
     "wof:geomhash":"5eae1e9e0826b6f3aff356709a144676",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243403007,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nedolakanda",
     "wof:parent_id":1092061085,
     "wof:placetype":"locality",

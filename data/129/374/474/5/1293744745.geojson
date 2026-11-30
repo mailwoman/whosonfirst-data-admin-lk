@@ -26,6 +26,12 @@
     "lbl:bbox":"80.7232,6.9514,80.7632,6.9914",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8822588825881: \"d5ac1724-2316-4ca5-8e5c-5d795fc2cd89\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7546558
+        "gn:id":7546558,
+        "ovtr:id":"d5ac1724-2316-4ca5-8e5c-5d795fc2cd89"
     },
     "wof:country":"LK",
     "wof:geomhash":"a734864af39e3627f027dc95dbca9760",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293744745,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mudongama",
     "wof:parent_id":1092064313,
     "wof:placetype":"locality",

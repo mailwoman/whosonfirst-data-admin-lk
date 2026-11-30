@@ -26,6 +26,12 @@
     "lbl:bbox":"79.827,7.2371,79.867,7.2771",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8073150755241: \"062ebc71-a5fa-4479-a545-830cb53d6d8a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1248852
+        "gn:id":1248852,
+        "ovtr:id":"062ebc71-a5fa-4479-a545-830cb53d6d8a"
     },
     "wof:country":"LK",
     "wof:geomhash":"12cbea71ddac0e76537ccfebd0d51e90",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1225984677,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Daluwekotuwa",
     "wof:parent_id":1092064053,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"81.1653,6.8867,81.2053,6.9267",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8990253923745: \"25ff1c4a-785b-4e37-bf97-cca6154e45a9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7618422
+        "gn:id":7618422,
+        "ovtr:id":"25ff1c4a-785b-4e37-bf97-cca6154e45a9"
     },
     "wof:country":"LK",
     "wof:geomhash":"cb08f5169f0c854c3379c458ea20200f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276499803,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keenagahakumbura",
     "wof:parent_id":1092056763,
     "wof:placetype":"locality",

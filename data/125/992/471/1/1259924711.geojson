@@ -26,6 +26,12 @@
     "lbl:bbox":"80.9957,7.1812,81.0357,7.2212",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8250748778477: \"59aaf44e-e1fd-4c6a-a22f-f552a6d0abe3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1241774
+        "gn:id":1241774,
+        "ovtr:id":"59aaf44e-e1fd-4c6a-a22f-f552a6d0abe3"
     },
     "wof:country":"LK",
     "wof:geomhash":"1eaf0dfcec16ef50dea171e74a8e5da2",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1259924711,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kandakapuulpota",
     "wof:parent_id":1092060319,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"79.8669,6.7709,79.9069,6.8109",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8296534137718: \"8d059df3-7b0d-4a99-bd84-a5b63b99643c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1228685
+        "gn:id":1228685,
+        "ovtr:id":"8d059df3-7b0d-4a99-bd84-a5b63b99643c"
     },
     "wof:country":"LK",
     "wof:geomhash":"59bb9413ac272a31964ca850c7eafb0a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326870263,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rawatawatta",
     "wof:parent_id":1092063487,
     "wof:placetype":"locality",

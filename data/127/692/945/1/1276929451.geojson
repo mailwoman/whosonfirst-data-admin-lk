@@ -26,6 +26,12 @@
     "lbl:bbox":"79.8594,6.9379,79.8994,6.9779",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8647595086406: \"17017ca2-4fdf-4660-8dfd-a93902d4d0ed\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1230609
+        "gn:id":1230609,
+        "ovtr:id":"17017ca2-4fdf-4660-8dfd-a93902d4d0ed"
     },
     "wof:country":"LK",
     "wof:geomhash":"1fc7ccd2308946bdad60c9a5a55d71f4",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276929451,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Peliyagodawatta",
     "wof:parent_id":1092057419,
     "wof:placetype":"locality",

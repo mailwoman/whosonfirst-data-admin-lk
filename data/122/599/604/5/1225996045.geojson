@@ -26,6 +26,12 @@
     "lbl:bbox":"80.29667,8.94667,80.33667,8.98667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8397418594382: \"7e7bbe2e-bb30-432a-919a-0f039e847458\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,6 +53,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1225147,
+        "ovtr:id":"7e7bbe2e-bb30-432a-919a-0f039e847458",
         "wk:page":"Valliyappalai"
     },
     "wof:country":"LK",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1225996045,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Valliyappalai",
     "wof:parent_id":1092062713,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"80.91333,7.31333,80.95333,7.35333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8220917780626: \"3d1e1452-d529-4a1e-b239-ca5e491983a5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,6 +46,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1245211,
+        "ovtr:id":"3d1e1452-d529-4a1e-b239-ca5e491983a5",
         "wk:page":"Gurulupota"
     },
     "wof:country":"LK",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1327494449,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gurulupota",
     "wof:parent_id":1092063337,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"79.7361,8.2094,79.7761,8.2494",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8283954461290: \"5b54fcd0-6b79-471b-b3a7-4f95df377d3c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1236252
+        "gn:id":1236252,
+        "ovtr:id":"5b54fcd0-6b79-471b-b3a7-4f95df377d3c"
     },
     "wof:country":"LK",
     "wof:geomhash":"23b7c8bee6a77a1ae169086dad36b39e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326975749,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mandalakuda",
     "wof:parent_id":1092060219,
     "wof:placetype":"locality",

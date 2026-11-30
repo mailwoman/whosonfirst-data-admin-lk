@@ -26,6 +26,12 @@
     "lbl:bbox":"80.7581,7.082,80.7981,7.122",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8075869122312: \"ea6127f1-5933-4b53-abf1-c3fb440e098d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7474518
+        "gn:id":7474518,
+        "ovtr:id":"ea6127f1-5933-4b53-abf1-c3fb440e098d"
     },
     "wof:country":"LK",
     "wof:geomhash":"b21fd41446ec897589649adf3578a499",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276170997,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rahatungodawatta",
     "wof:parent_id":1092059139,
     "wof:placetype":"locality",

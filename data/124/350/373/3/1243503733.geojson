@@ -26,6 +26,12 @@
     "lbl:bbox":"79.9053,7.4128,79.9453,7.4528",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8345390939002: \"0e445812-3961-4311-87eb-7558f82d0faf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7437650
+        "gn:id":7437650,
+        "ovtr:id":"0e445812-3961-4311-87eb-7558f82d0faf"
     },
     "wof:country":"LK",
     "wof:geomhash":"400481b7a1b61e47309ef25fb1d91bc0",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243503733,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Welipennagahamulla",
     "wof:parent_id":1092066989,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"80.8185,6.8825,80.8585,6.9225",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8935769401382: \"2b0ea34c-9742-4257-b460-dcca2bbf2636\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1244698
+        "gn:id":1244698,
+        "ovtr:id":"2b0ea34c-9742-4257-b460-dcca2bbf2636"
     },
     "wof:country":"LK",
     "wof:geomhash":"c216ce833071867d4d422328e7f8e28a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1260342033,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Harakgamakanda",
     "wof:parent_id":1092067933,
     "wof:placetype":"locality",

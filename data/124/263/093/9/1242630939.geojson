@@ -26,6 +26,12 @@
     "lbl:bbox":"81.0163,6.833,81.0563,6.873",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8925357459459: \"683bee44-6a47-49c4-a9d8-4422a34f7d4e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7616490
+        "gn:id":7616490,
+        "ovtr:id":"683bee44-6a47-49c4-a9d8-4422a34f7d4e"
     },
     "wof:country":"LK",
     "wof:geomhash":"adc918d33d2bb12748227661baa0642b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1242630939,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Helakitalella",
     "wof:parent_id":1092058259,
     "wof:placetype":"locality",

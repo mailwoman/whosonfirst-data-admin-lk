@@ -26,6 +26,12 @@
     "lbl:bbox":"80.5511,8.6011,80.5911,8.6411",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8107373735558: \"00b2fc99-1ea8-4f7d-8bca-00645d7615b5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1246853
+        "gn:id":1246853,
+        "ovtr:id":"00b2fc99-1ea8-4f7d-8bca-00645d7615b5"
     },
     "wof:country":"LK",
     "wof:geomhash":"48d355a5e09e7aaebb1b85132d70df84",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276388557,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Etakada",
     "wof:parent_id":1092063139,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"80.2628,8.0656,80.3028,8.1056",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8112641854238: \"ed0b7228-bd06-496e-b313-0a3aecfa00ed\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7436072
+        "gn:id":7436072,
+        "ovtr:id":"ed0b7228-bd06-496e-b313-0a3aecfa00ed"
     },
     "wof:country":"LK",
     "wof:geomhash":"82d054c8b376ba6bfa7c13283c734b54",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1225993787,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nelungama",
     "wof:parent_id":1092058547,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"81.3603,8.3486,81.4003,8.3886",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8256205811843: \"b156111a-6596-47db-a2fa-000e033f0834\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1228137
+        "gn:id":1228137,
+        "ovtr:id":"b156111a-6596-47db-a2fa-000e033f0834"
     },
     "wof:country":"LK",
     "wof:geomhash":"01dbc91fd630785b3a0505c98aa3a50a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1327177117,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Senamvali",
     "wof:parent_id":1092067467,
     "wof:placetype":"locality",

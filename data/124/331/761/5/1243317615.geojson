@@ -26,6 +26,12 @@
     "lbl:bbox":"80.6866,6.687,80.7266,6.727",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8034197375550: \"4991af12-0252-4dfe-8e55-35e3b0088852\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1246820
+        "gn:id":1246820,
+        "ovtr:id":"4991af12-0252-4dfe-8e55-35e3b0088852"
     },
     "wof:country":"LK",
     "wof:geomhash":"7dcf41dac15633bf500816adaf754d47",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243317615,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Atawakwala",
     "wof:parent_id":1092059597,
     "wof:placetype":"locality",

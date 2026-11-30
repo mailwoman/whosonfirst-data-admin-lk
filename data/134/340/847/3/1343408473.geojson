@@ -26,6 +26,12 @@
     "lbl:bbox":"80.61333,6.98,80.65333,7.02",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8106562428727: \"3facc7c9-3f8e-4c38-aaa3-5e8e194709f3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1237487
+        "gn:id":1237487,
+        "ovtr:id":"3facc7c9-3f8e-4c38-aaa3-5e8e194709f3"
     },
     "wof:country":"LK",
     "wof:geomhash":"735e81cdb4b28597ee49aedc9362a9dd",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343408473,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Madakumbura",
     "wof:parent_id":1092061445,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"80.66333,7.24667,80.70333,7.28667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8133293581560: \"4e7b5b08-d871-4e39-92d1-5787a3e1046a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1239210
+        "gn:id":1239210,
+        "ovtr:id":"4e7b5b08-d871-4e39-92d1-5787a3e1046a"
     },
     "wof:country":"LK",
     "wof:geomhash":"2a8e251dc840f6ffa21cfbf93a3447d0",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1260242819,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kosinna",
     "wof:parent_id":1092060383,
     "wof:placetype":"locality",

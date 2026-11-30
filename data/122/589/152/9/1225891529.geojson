@@ -26,6 +26,12 @@
     "lbl:bbox":"80.58,7.68,80.62,7.72",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8595295980828: \"a57bb473-d817-4bc6-9175-56f8e0410eac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1251841
+        "gn:id":1251841,
+        "ovtr:id":"a57bb473-d817-4bc6-9175-56f8e0410eac"
     },
     "wof:country":"LK",
     "wof:geomhash":"07840f484b0543a3a5920d1c9ab66cb5",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1225891529,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alutgama",
     "wof:parent_id":1092058513,
     "wof:placetype":"locality",

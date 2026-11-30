@@ -26,6 +26,12 @@
     "lbl:bbox":"80.5218,7.2424,80.5618,7.2824",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8266465427047: \"71c6c980-e0b7-4e54-8011-4f1a974e98c8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,6 +49,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1243207,
+        "ovtr:id":"71c6c980-e0b7-4e54-8011-4f1a974e98c8",
         "wk:page":"Illukwatta"
     },
     "wof:country":"LK",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293341015,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ilukwatta",
     "wof:parent_id":1092068267,
     "wof:placetype":"locality",

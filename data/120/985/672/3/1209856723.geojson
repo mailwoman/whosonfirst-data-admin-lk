@@ -26,6 +26,12 @@
     "lbl:bbox":"80.44667,5.96333,80.48667,6.00333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8570333349063: \"b00a8db1-b875-478f-a048-8efe5b5d0dff\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1224197
+        "gn:id":1224197,
+        "ovtr:id":"b00a8db1-b875-478f-a048-8efe5b5d0dff"
     },
     "wof:country":"LK",
     "wof:geomhash":"c07f1f43c3b3985ea9a886e4612f051b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209856723,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Warakapitiya",
     "wof:parent_id":1092068003,
     "wof:placetype":"locality",

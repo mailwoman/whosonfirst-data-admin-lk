@@ -26,6 +26,12 @@
     "lbl:bbox":"80.49667,8.73,80.53667,8.77",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8563635373682: \"e401b4b4-fd14-4222-9f73-1b3c3a02db7c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1227941
+        "gn:id":1227941,
+        "ovtr:id":"e401b4b4-fd14-4222-9f73-1b3c3a02db7c"
     },
     "wof:country":"LK",
     "wof:geomhash":"4ee6e5b8607c3c5c1a8d0f3a6755295d",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259931665,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sinnapputukkulam",
     "wof:parent_id":1092067383,
     "wof:placetype":"locality",

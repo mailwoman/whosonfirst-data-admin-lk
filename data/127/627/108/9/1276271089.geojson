@@ -26,6 +26,12 @@
     "lbl:bbox":"80.6646,6.0909,80.7046,6.1309",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8522473289874: \"089539e2-2b89-4f2b-abe5-3344816a458f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1231331
+        "gn:id":1231331,
+        "ovtr:id":"089539e2-2b89-4f2b-abe5-3344816a458f"
     },
     "wof:country":"LK",
     "wof:geomhash":"4dcc57921e18fec55bf62ad1eb28287b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276271089,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pananwela",
     "wof:parent_id":1092058979,
     "wof:placetype":"locality",

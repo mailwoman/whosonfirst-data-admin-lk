@@ -26,6 +26,12 @@
     "lbl:bbox":"80.5889,7.4479,80.6289,7.4879",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8422720741429: \"1d7ec491-11a4-4958-889c-d1f4bd9cdbc7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1247710
+        "gn:id":1247710,
+        "ovtr:id":"1d7ec491-11a4-4958-889c-d1f4bd9cdbc7"
     },
     "wof:country":"LK",
     "wof:geomhash":"3f33ba17e99c86aaaf5749bb6c721a65",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1276281535,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dodandeniya",
     "wof:parent_id":1092062869,
     "wof:placetype":"locality",

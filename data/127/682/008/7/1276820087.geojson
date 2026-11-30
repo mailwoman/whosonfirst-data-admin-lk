@@ -26,6 +26,12 @@
     "lbl:bbox":"80.6527,8.9262,80.6927,8.9662",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8990387520540: \"4e3c170f-691d-47ad-81e2-4f20fd5c3928\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1238914
+        "gn:id":1238914,
+        "ovtr:id":"4e3c170f-691d-47ad-81e2-4f20fd5c3928"
     },
     "wof:country":"LK",
     "wof:geomhash":"ded59c7a04bb97121dc8567f3d15570e",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276820087,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kovilpuliyankulam Junction",
     "wof:parent_id":1092067297,
     "wof:placetype":"locality",

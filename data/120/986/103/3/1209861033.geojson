@@ -27,6 +27,12 @@
     "lbl:bbox":"80.64667,7.83,80.68667,7.87",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8827192276232: \"dea063c2-d872-4f3e-925a-18662eb627b7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1228809
+        "gn:id":1228809,
+        "ovtr:id":"dea063c2-d872-4f3e-925a-18662eb627b7"
     },
     "wof:country":"LK",
     "wof:geomhash":"e132c8243fed79481d3ab2ceef1f1b37",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1209861033,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ratmalagaha-ela",
     "wof:parent_id":1092057503,
     "wof:placetype":"locality",

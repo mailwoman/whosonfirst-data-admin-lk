@@ -26,6 +26,12 @@
     "lbl:bbox":"80.1152,7.0309,80.1552,7.0709",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8583542879685: \"31a42b52-161b-44a4-871a-8386a3eda241\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1235074
+        "gn:id":1235074,
+        "ovtr:id":"31a42b52-161b-44a4-871a-8386a3eda241"
     },
     "wof:country":"LK",
     "wof:geomhash":"424192fe5c343a5ada6ed8f72ce797a8",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209267487,
-    "wof:lastmodified":1566594929,
+    "wof:lastmodified":1796066469,
     "wof:name":"Millate",
     "wof:parent_id":85632313,
     "wof:placetype":"locality",

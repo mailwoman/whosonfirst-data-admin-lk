@@ -26,6 +26,12 @@
     "lbl:bbox":"80.93,8.09667,80.97,8.13667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8756646918031: \"8b5b7fd5-8c88-496e-9672-17e342f18b9f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1223233
+        "gn:id":1223233,
+        "ovtr:id":"8b5b7fd5-8c88-496e-9672-17e342f18b9f"
     },
     "wof:country":"LK",
     "wof:geomhash":"bc174d8220eda44c7917904eb37c81b0",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226809717,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wiharagama",
     "wof:parent_id":1092063181,
     "wof:placetype":"locality",

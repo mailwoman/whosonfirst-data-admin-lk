@@ -26,6 +26,12 @@
     "lbl:bbox":"80.6424,7.1669,80.6824,7.2069",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8838356984902: \"a4f788bb-c130-493b-b87f-01529373d87d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,6 +52,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1231784,
+        "ovtr:id":"a4f788bb-c130-493b-b87f-01529373d87d",
         "wk:page":"Palle_Deltota"
     },
     "wof:country":"LK",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1193228939,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Palle Deltota",
     "wof:parent_id":1092058013,
     "wof:placetype":"locality",

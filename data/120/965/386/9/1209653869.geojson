@@ -26,6 +26,12 @@
     "lbl:bbox":"80.4394,9.5316,80.4794,9.5716",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8287713469191: \"918082e2-ddd9-4632-8a09-cd77394caa56\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1229475
+        "gn:id":1229475,
+        "ovtr:id":"918082e2-ddd9-4632-8a09-cd77394caa56"
     },
     "wof:country":"LK",
     "wof:geomhash":"24800195edbe809d73b7a72b7db21a82",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1209653869,
-    "wof:lastmodified":1566594801,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pullaveli",
     "wof:parent_id":85632313,
     "wof:placetype":"locality",

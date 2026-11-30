@@ -26,6 +26,12 @@
     "lbl:bbox":"80.697,6.6492,80.737,6.6892",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8994547651978: \"c990b51a-d088-4461-9c2d-0a76abc80e4e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1247109
+        "gn:id":1247109,
+        "ovtr:id":"c990b51a-d088-4461-9c2d-0a76abc80e4e"
     },
     "wof:country":"LK",
     "wof:geomhash":"38b6c0b0e244ca318df4a3af6f2dfaad",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326771861,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ellearawa",
     "wof:parent_id":1092059597,
     "wof:placetype":"locality",

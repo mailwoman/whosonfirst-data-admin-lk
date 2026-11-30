@@ -26,6 +26,12 @@
     "lbl:bbox":"80.6129,8.5115,80.6529,8.5515",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8490273679074: \"78c7de23-1817-414b-903c-78c41a9e5490\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1230264
+        "gn:id":1230264,
+        "ovtr:id":"78c7de23-1817-414b-903c-78c41a9e5490"
     },
     "wof:country":"LK",
     "wof:geomhash":"f89ab23b7f88692ed067b6720d920cdc",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343511523,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pihimbigollewa",
     "wof:parent_id":1092065687,
     "wof:placetype":"locality",

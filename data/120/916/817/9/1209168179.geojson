@@ -26,6 +26,12 @@
     "lbl:bbox":"80.48,6.04667,80.52,6.08667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8468092126321: \"eeaa0b45-5b25-4235-a871-069316e121ae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -36,6 +42,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1232376,
+        "ovtr:id":"eeaa0b45-5b25-4235-a871-069316e121ae",
         "wk:page":"Pahala_Aturaliya"
     },
     "wof:country":"LK",
@@ -47,7 +54,7 @@
         }
     ],
     "wof:id":1209168179,
-    "wof:lastmodified":1566594913,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pahala Aturaliya",
     "wof:parent_id":85632313,
     "wof:placetype":"locality",

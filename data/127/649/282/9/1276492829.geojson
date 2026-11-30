@@ -26,6 +26,12 @@
     "lbl:bbox":"80.78,7.49667,80.82,7.53667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8468529536554: \"a666a030-b5c6-4304-bf80-e7eae177d75d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,6 +46,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1228989,
+        "ovtr:id":"a666a030-b5c6-4304-bf80-e7eae177d75d",
         "wk:page":"Rambukkoluwa"
     },
     "wof:country":"LK",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276492829,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rambukkoluwa",
     "wof:parent_id":1092061819,
     "wof:placetype":"locality",

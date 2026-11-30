@@ -27,6 +27,12 @@
     "lbl:bbox":"80.61333,8.23,80.65333,8.27",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8935272349493: \"a9adc7b5-0e70-4971-a1a2-52c165dbd10a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1227836
+        "gn:id":1227836,
+        "ovtr:id":"a9adc7b5-0e70-4971-a1a2-52c165dbd10a"
     },
     "wof:country":"LK",
     "wof:geomhash":"a9907b584ccd82a71587c4afebb1ae39",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1193224603,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Siwalakulama",
     "wof:parent_id":1092058467,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"80.21333,9.06333,80.25333,9.10333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8086426630497: \"a43a37a0-b032-4fbc-8edd-473d2fdb0a5e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1230936
+        "gn:id":1230936,
+        "ovtr:id":"a43a37a0-b032-4fbc-8edd-473d2fdb0a5e"
     },
     "wof:country":"LK",
     "wof:geomhash":"fa7439b02f07c243fdf77f58b1f421be",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1309844595,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Parappukkal",
     "wof:parent_id":1092062713,
     "wof:placetype":"locality",

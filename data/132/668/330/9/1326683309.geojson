@@ -27,6 +27,12 @@
     "lbl:bbox":"80.84667,6.89667,80.88667,6.93667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8362862179123: \"d59f8437-ad04-48b2-9c18-da6f3ec15ec1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1223240
+        "gn:id":1223240,
+        "ovtr:id":"d59f8437-ad04-48b2-9c18-da6f3ec15ec1"
     },
     "wof:country":"LK",
     "wof:geomhash":"c3f5a9a67d9e8ed24163a758e7df561f",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1326683309,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Widurepola",
     "wof:parent_id":1092067933,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"81.2818,6.8744,81.3218,6.9144",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8340140994621: \"2dc891e3-dfe5-47b7-9254-c2a9c556a244\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7618189
+        "gn:id":7618189,
+        "ovtr:id":"2dc891e3-dfe5-47b7-9254-c2a9c556a244"
     },
     "wof:country":"LK",
     "wof:geomhash":"4453224c3e8dac1f380ef08fedddfa40",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1193081665,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buthsaranapitiya",
     "wof:parent_id":1092063443,
     "wof:placetype":"locality",

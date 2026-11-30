@@ -26,6 +26,12 @@
     "lbl:bbox":"81.0717,6.7088,81.1117,6.7488",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8736738239548: \"ae66e899-94a2-42ab-9f07-6da91d741ba7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1236502
+        "gn:id":1236502,
+        "ovtr:id":"ae66e899-94a2-42ab-9f07-6da91d741ba7"
     },
     "wof:country":"LK",
     "wof:geomhash":"cb5b36fc20a674141f45015cb44c0a75",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259728267,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malattawela",
     "wof:parent_id":1092068087,
     "wof:placetype":"locality",

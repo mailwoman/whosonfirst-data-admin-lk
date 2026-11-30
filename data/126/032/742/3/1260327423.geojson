@@ -26,6 +26,12 @@
     "lbl:bbox":"79.8897,6.7927,79.9297,6.8327",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8976892183454: \"2b121e55-40aa-411b-933c-9e203d795ee2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1226221
+        "gn:id":1226221,
+        "ovtr:id":"2b121e55-40aa-411b-933c-9e203d795ee2"
     },
     "wof:country":"LK",
     "wof:geomhash":"4c62b04ef24b386cdb4e0b579d032354",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1260327423,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tumbowila",
     "wof:parent_id":1092060885,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"80.2972,6.3945,80.3372,6.4345",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8780728025681: \"6692fbba-984f-4212-8719-c956b3a4b1e3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1226417
+        "gn:id":1226417,
+        "ovtr:id":"6692fbba-984f-4212-8719-c956b3a4b1e3"
     },
     "wof:country":"LK",
     "wof:geomhash":"e902f6fe820741e05c661c1958cdef38",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209367835,
-    "wof:lastmodified":1566594793,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tinniyawala",
     "wof:parent_id":85632313,
     "wof:placetype":"locality",

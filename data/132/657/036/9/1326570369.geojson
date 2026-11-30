@@ -26,6 +26,12 @@
     "lbl:bbox":"81.2591,6.8749,81.2991,6.9149",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8487638313399: \"d0fe921e-8747-4b6b-be5e-a30e85bdd8f2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1222941
+        "gn:id":1222941,
+        "ovtr:id":"d0fe921e-8747-4b6b-be5e-a30e85bdd8f2"
     },
     "wof:country":"LK",
     "wof:geomhash":"0929ab33bbcdf8bb9c15ef202ac9c8a3",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326570369,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yakurawa",
     "wof:parent_id":1092056763,
     "wof:placetype":"locality",

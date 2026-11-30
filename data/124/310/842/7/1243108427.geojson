@@ -27,6 +27,12 @@
     "lbl:bbox":"80.58,7.69667,80.62,7.73667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8823379704187: \"f7ee5985-8a31-4079-af5e-18e800c1cc28\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1231931
+        "gn:id":1231931,
+        "ovtr:id":"f7ee5985-8a31-4079-af5e-18e800c1cc28"
     },
     "wof:country":"LK",
     "wof:geomhash":"70e852866492d26b39c7f5797cb18425",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1243108427,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Palapatwela",
     "wof:parent_id":1092058513,
     "wof:placetype":"locality",

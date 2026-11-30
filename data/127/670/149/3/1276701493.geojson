@@ -26,6 +26,12 @@
     "lbl:bbox":"80.3184,7.2337,80.3584,7.2737",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8540300962797: \"4a3c582d-6a81-460b-9101-d7367c695418\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1223312
+        "gn:id":1223312,
+        "ovtr:id":"4a3c582d-6a81-460b-9101-d7367c695418"
     },
     "wof:country":"LK",
     "wof:geomhash":"eb095c8461674b1a5fb9c8db9c0318b1",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276701493,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wewaldeniya",
     "wof:parent_id":890455861,
     "wof:placetype":"locality",

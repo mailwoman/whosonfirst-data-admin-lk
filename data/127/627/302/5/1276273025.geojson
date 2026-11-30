@@ -26,6 +26,12 @@
     "lbl:bbox":"79.8423,9.7091,79.8823,9.7491",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8414873390569: \"3fe8102a-a511-49ac-8cf1-530183c8f66a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7323945
+        "gn:id":7323945,
+        "ovtr:id":"3fe8102a-a511-49ac-8cf1-530183c8f66a"
     },
     "wof:country":"LK",
     "wof:geomhash":"c1860bf0d49dc31a79bc89c1566a4331",
@@ -48,7 +55,7 @@
         }
     ],
     "wof:id":1276273025,
-    "wof:lastmodified":1566594660,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karunkali",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

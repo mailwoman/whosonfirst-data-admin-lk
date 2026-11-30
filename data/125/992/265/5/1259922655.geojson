@@ -26,6 +26,12 @@
     "lbl:bbox":"80.14667,9.78,80.18667,9.82",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8656877251479: \"26fab737-81d4-401c-a4a6-86cd53fbd1e6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1225747
+        "gn:id":1225747,
+        "ovtr:id":"26fab737-81d4-401c-a4a6-86cd53fbd1e6"
     },
     "wof:country":"LK",
     "wof:geomhash":"1bde06f3c7df04a731dfea637f5217fb",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259922655,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Uduppiddy",
     "wof:parent_id":1092067125,
     "wof:placetype":"locality",

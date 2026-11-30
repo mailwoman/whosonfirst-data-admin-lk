@@ -26,6 +26,12 @@
     "lbl:bbox":"79.9682,9.7591,80.0082,9.7991",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8509908750766: \"2a8d9c22-e367-4b4b-891d-37a6801b6012\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1230387
+        "gn:id":1230387,
+        "ovtr:id":"2a8d9c22-e367-4b4b-891d-37a6801b6012"
     },
     "wof:country":"LK",
     "wof:geomhash":"b3fb7cc58076a1e45c3e775c27681ed4",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343612977,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Periyavilan",
     "wof:parent_id":1092067213,
     "wof:placetype":"locality",

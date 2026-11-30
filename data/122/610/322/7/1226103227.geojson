@@ -26,6 +26,12 @@
     "lbl:bbox":"80.5466,7.4061,80.5866,7.4461",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8031961308528: \"8f0d4024-4287-4056-a12e-592bab2df7ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1239974
+        "gn:id":1239974,
+        "ovtr:id":"8f0d4024-4287-4056-a12e-592bab2df7ad"
     },
     "wof:country":"LK",
     "wof:geomhash":"274c7a4e144f946da9f306354b72db9b",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226103227,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Udakitulgolla",
     "wof:parent_id":1092065547,
     "wof:placetype":"locality",

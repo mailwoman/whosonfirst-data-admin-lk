@@ -26,6 +26,12 @@
     "lbl:bbox":"80.7141,8.0062,80.7541,8.0462",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8872479374583: \"f804e5ac-0154-4831-8af6-5c21cea5e967\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1243999
+        "gn:id":1243999,
+        "ovtr:id":"f804e5ac-0154-4831-8af6-5c21cea5e967"
     },
     "wof:country":"LK",
     "wof:geomhash":"afa69108deef65469d021fb7e8a28a2c",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243122387,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hiriwadunna",
     "wof:parent_id":1092064945,
     "wof:placetype":"locality",

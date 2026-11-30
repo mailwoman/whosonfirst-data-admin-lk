@@ -26,6 +26,12 @@
     "lbl:bbox":"80.6625,8.9136,80.7025,8.9536",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8896399253840: \"b597d282-c091-460f-9055-8143d3aa452d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,6 +49,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1224988,
+        "ovtr:id":"b597d282-c091-460f-9055-8143d3aa452d",
         "wk:page":"Vedivaittakallu"
     },
     "wof:country":"LK",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293835211,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vedivaittakallu",
     "wof:parent_id":1092067297,
     "wof:placetype":"locality",

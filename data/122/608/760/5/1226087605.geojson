@@ -26,6 +26,12 @@
     "lbl:bbox":"80.4388,7.3689,80.4788,7.4089",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8512930353977: \"3980d2f3-3cb2-4a97-8f4b-e448b069981d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1242456
+        "gn:id":1242456,
+        "ovtr:id":"3980d2f3-3cb2-4a97-8f4b-e448b069981d"
     },
     "wof:country":"LK",
     "wof:geomhash":"e34e1b72cfdeebfb78e23f8951bc398a",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226087605,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kahapatwala",
     "wof:parent_id":1092063021,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"80.93246,7.32975,80.97246,7.36975",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8699923081807: \"894a47a2-672c-4bfc-be8f-b6a434a91f05\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,6 +46,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1244660,
+        "ovtr:id":"894a47a2-672c-4bfc-be8f-b6a434a91f05",
         "wk:page":"Hassalaka"
     },
     "wof:country":"LK",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276722939,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hassalaka",
     "wof:parent_id":1092063337,
     "wof:placetype":"locality",

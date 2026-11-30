@@ -26,6 +26,12 @@
     "lbl:bbox":"81.0182,6.8497,81.0582,6.8897",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8906491492164: \"fc128a74-a32b-4f24-b2ed-d0dd07bacfbf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1240005
+        "gn:id":1240005,
+        "ovtr:id":"fc128a74-a32b-4f24-b2ed-d0dd07bacfbf"
     },
     "wof:country":"LK",
     "wof:geomhash":"6051299238a70c3304a8483161a40bbe",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209255299,
-    "wof:lastmodified":1566594863,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kithalella",
     "wof:parent_id":85632313,
     "wof:placetype":"locality",

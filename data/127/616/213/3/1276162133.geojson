@@ -26,6 +26,12 @@
     "lbl:bbox":"80.21333,9.13,80.25333,9.17",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8184266993050: \"a141a0ab-b18d-4402-9fa9-d81185237441\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1241932
+        "gn:id":1241932,
+        "ovtr:id":"a141a0ab-b18d-4402-9fa9-d81185237441"
     },
     "wof:country":"LK",
     "wof:geomhash":"624eb299f5baf05d2e3875522460501d",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276162133,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalvilan",
     "wof:parent_id":1092066833,
     "wof:placetype":"locality",

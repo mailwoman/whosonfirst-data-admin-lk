@@ -26,6 +26,12 @@
     "lbl:bbox":"80.3439,8.4466,80.3839,8.4866",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8121744759789: \"dd405d8a-53ec-429f-92bb-7b6c55907450\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1236034
+        "gn:id":1236034,
+        "ovtr:id":"dd405d8a-53ec-429f-92bb-7b6c55907450"
     },
     "wof:country":"LK",
     "wof:geomhash":"7bafd8f0ffe7909dd08591ad31cadfe8",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226202985,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Marakkala Palugollewa",
     "wof:parent_id":1092064353,
     "wof:placetype":"locality",

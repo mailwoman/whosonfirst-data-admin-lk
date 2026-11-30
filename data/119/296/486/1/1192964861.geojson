@@ -26,6 +26,12 @@
     "lbl:bbox":"80.336,8.0709,80.376,8.1109",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8510635074311: \"f3d17472-c53a-4a65-a983-27c5c69027d5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7435991
+        "gn:id":7435991,
+        "ovtr:id":"f3d17472-c53a-4a65-a983-27c5c69027d5"
     },
     "wof:country":"LK",
     "wof:geomhash":"8d92fa60ee4877c79e36dd1b7cc0af9a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1192964861,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tammennawa",
     "wof:parent_id":1092066503,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"80.6385,6.3886,80.6785,6.4286",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8496866147081: \"ea72e6e8-619b-4bf6-bce1-d7686028c4ec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1226202
+        "gn:id":1226202,
+        "ovtr:id":"ea72e6e8-619b-4bf6-bce1-d7686028c4ec"
     },
     "wof:country":"LK",
     "wof:geomhash":"a748f2edabd4fe6aafb51d8f29ca3778",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209656615,
-    "wof:lastmodified":1566594799,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tundolakanda",
     "wof:parent_id":85632313,
     "wof:placetype":"locality",

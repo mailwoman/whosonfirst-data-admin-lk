@@ -26,6 +26,12 @@
     "lbl:bbox":"81.3172,6.7591,81.3572,6.7991",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8161930834875: \"3d3a25e6-fb06-41ee-b1da-47c0c26a407d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7618026
+        "gn:id":7618026,
+        "ovtr:id":"3d3a25e6-fb06-41ee-b1da-47c0c26a407d"
     },
     "wof:country":"LK",
     "wof:geomhash":"62973ece4034c73cc497a1870169a79c",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293828781,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Suduwaturaara",
     "wof:parent_id":1092063443,
     "wof:placetype":"locality",

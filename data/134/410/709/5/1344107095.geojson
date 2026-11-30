@@ -26,6 +26,12 @@
     "lbl:bbox":"80.2256,8.5513,80.2656,8.5913",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8022469821612: \"4668e8d4-6cc6-4eb8-bb93-7b2ba8df274b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8303609
+        "gn:id":8303609,
+        "ovtr:id":"4668e8d4-6cc6-4eb8-bb93-7b2ba8df274b"
     },
     "wof:country":"LK",
     "wof:geomhash":"03aebd8a6d0d95fd8b57966d411c9f66",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1344107095,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanthirimale",
     "wof:parent_id":1092062291,
     "wof:placetype":"locality",

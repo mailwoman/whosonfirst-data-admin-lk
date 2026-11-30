@@ -26,6 +26,12 @@
     "lbl:bbox":"79.8712,6.8293,79.9112,6.8693",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8247108710531: \"fe409940-95bc-4aba-b712-ff36e4b099e5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1250018
+        "gn:id":1250018,
+        "ovtr:id":"fe409940-95bc-4aba-b712-ff36e4b099e5"
     },
     "wof:country":"LK",
     "wof:geomhash":"fc7bf84b72fa5332ae2cb5dabefcb0b3",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276485387,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bellantara",
     "wof:parent_id":1092060885,
     "wof:placetype":"locality",

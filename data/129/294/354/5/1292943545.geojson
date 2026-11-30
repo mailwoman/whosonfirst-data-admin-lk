@@ -26,6 +26,12 @@
     "lbl:bbox":"79.9278,8.7267,79.9678,8.7667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8650961849471: \"5d886feb-4c75-4971-a5fd-0f962056445b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1228046
+        "gn:id":1228046,
+        "ovtr:id":"5d886feb-4c75-4971-a5fd-0f962056445b"
     },
     "wof:country":"LK",
     "wof:geomhash":"ac9e54a2ce0b4dfe7d2a25d0c1c42097",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1292943545,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Silavatturai",
     "wof:parent_id":1092063647,
     "wof:placetype":"locality",

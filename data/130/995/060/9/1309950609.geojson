@@ -26,6 +26,12 @@
     "lbl:bbox":"81.21333,7.26333,81.25333,7.30333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8446625458104: \"e0791080-a4eb-40f6-8c19-fb9840493a96\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1248569
+        "gn:id":1248569,
+        "ovtr:id":"e0791080-a4eb-40f6-8c19-fb9840493a96"
     },
     "wof:country":"LK",
     "wof:geomhash":"5a388afd5900b8e55ddb0489ce171cc6",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1309950609,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Darkumbura",
     "wof:parent_id":1092065929,
     "wof:placetype":"locality",

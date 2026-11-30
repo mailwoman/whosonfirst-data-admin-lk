@@ -26,6 +26,12 @@
     "lbl:bbox":"80.3861,7.4869,80.4261,7.5269",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8111622061218: \"417076e8-332c-447f-87f0-a6dccd949f26\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1226285
+        "gn:id":1226285,
+        "ovtr:id":"417076e8-332c-447f-87f0-a6dccd949f26"
     },
     "wof:country":"LK",
     "wof:geomhash":"5cc0b22e43ec56c232799e235ae5a2be",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209875871,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Torayaya",
     "wof:parent_id":1092062437,
     "wof:placetype":"locality",

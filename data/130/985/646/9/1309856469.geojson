@@ -26,6 +26,12 @@
     "lbl:bbox":"80.9113,7.0651,80.9513,7.1051",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8978061835211: \"2496294c-ae0b-4274-a0b4-930891eac481\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,6 +49,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1222833,
+        "ovtr:id":"2496294c-ae0b-4274-a0b4-930891eac481",
         "wk:page":"Yatimadura"
     },
     "wof:country":"LK",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1309856469,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yatimadura",
     "wof:parent_id":1092067535,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"81.3667,6.8879,81.4067,6.9279",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8560398650192: \"3ba7b8c9-3c6f-496d-b989-497516c8c124\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1240349
+        "gn:id":1240349,
+        "ovtr:id":"3ba7b8c9-3c6f-496d-b989-497516c8c124"
     },
     "wof:country":"LK",
     "wof:geomhash":"ad99311598316172469bba14276205a1",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226395895,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kimbulawelagama",
     "wof:parent_id":1092066203,
     "wof:placetype":"locality",

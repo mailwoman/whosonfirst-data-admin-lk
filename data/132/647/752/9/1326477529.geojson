@@ -26,6 +26,12 @@
     "lbl:bbox":"80.5704,7.0501,80.6104,7.0901",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8932368618762: \"d945f690-79b9-47e0-9b21-6d4fe3d572ae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7435630
+        "gn:id":7435630,
+        "ovtr:id":"d945f690-79b9-47e0-9b21-6d4fe3d572ae"
     },
     "wof:country":"LK",
     "wof:geomhash":"9006872273ed69e999e0b5e71b89f11c",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326477529,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nayapana Colony",
     "wof:parent_id":1092061445,
     "wof:placetype":"locality",

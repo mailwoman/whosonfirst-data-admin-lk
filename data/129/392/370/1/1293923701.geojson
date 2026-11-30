@@ -26,6 +26,12 @@
     "lbl:bbox":"79.91333,6.96333,79.95333,7.00333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8164358267262: \"9726fafe-0dc4-4a11-b729-0cb7089c96ae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1227292
+        "gn:id":1227292,
+        "ovtr:id":"9726fafe-0dc4-4a11-b729-0cb7089c96ae"
     },
     "wof:country":"LK",
     "wof:geomhash":"5b0b6291d455e4bff2af402140df58b9",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293923701,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Talawatuhenpita North",
     "wof:parent_id":1092060843,
     "wof:placetype":"locality",

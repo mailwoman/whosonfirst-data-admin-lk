@@ -26,6 +26,12 @@
     "lbl:bbox":"80.017,6.7559,80.057,6.7959",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8574332049931: \"3de1da36-6ab2-4661-b854-dfc61ea9440f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1227429
+        "gn:id":1227429,
+        "ovtr:id":"3de1da36-6ab2-4661-b854-dfc61ea9440f"
     },
     "wof:country":"LK",
     "wof:geomhash":"1ee1a4b89d6a7d4868c86e5ad555839e",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226703109,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Talagala South",
     "wof:parent_id":1092059431,
     "wof:placetype":"locality",

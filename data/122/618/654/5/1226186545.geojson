@@ -26,6 +26,12 @@
     "lbl:bbox":"79.9253,6.8952,79.9653,6.9352",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8457758160081: \"d77a4945-4238-45ce-b831-48eda6e215fa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1227409
+        "gn:id":1227409,
+        "ovtr:id":"d77a4945-4238-45ce-b831-48eda6e215fa"
     },
     "wof:country":"LK",
     "wof:geomhash":"5fe72cbd5768aa6421d13e3c6e80e97b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226186545,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Talahena",
     "wof:parent_id":1092059875,
     "wof:placetype":"locality",

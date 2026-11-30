@@ -26,6 +26,12 @@
     "lbl:bbox":"80.1906,8.3929,80.2306,8.4329",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8006168126643: \"16cf57e8-d713-4260-97bb-07db0c833d8d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1247471
+        "gn:id":1247471,
+        "ovtr:id":"16cf57e8-d713-4260-97bb-07db0c833d8d"
     },
     "wof:country":"LK",
     "wof:geomhash":"70d211c6ac67d7d7144a38d5f0bc0d33",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1242728099,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dunumadalewa",
     "wof:parent_id":1092062291,
     "wof:placetype":"locality",

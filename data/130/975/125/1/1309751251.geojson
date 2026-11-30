@@ -27,6 +27,12 @@
     "lbl:bbox":"80.59667,5.94667,80.63667,5.98667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8850636854234: \"20c6a8a2-ad69-408a-8d3a-361a9e793103\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1230910
+        "gn:id":1230910,
+        "ovtr:id":"20c6a8a2-ad69-408a-8d3a-361a9e793103"
     },
     "wof:country":"LK",
     "wof:geomhash":"5138df0546e6e1e6d20473a6f3a26e52",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1309751251,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Parawahera",
     "wof:parent_id":1092062917,
     "wof:placetype":"locality",

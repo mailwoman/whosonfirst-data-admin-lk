@@ -13,6 +13,12 @@
     "lbl:bbox":"80.14667,9.79667,80.18667,9.83667",
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8569622530231: \"055e7b08-82c8-4f02-acf7-a375d677c3c8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":8.0,
@@ -109,6 +115,7 @@
     "wof:concordances":{
         "gn:id":1225142,
         "gp:id":2188121,
+        "ovtr:id":"055e7b08-82c8-4f02-acf7-a375d677c3c8",
         "qs_pg:id":184759,
         "wd:id":"Q2688290",
         "wk:page":"Valvettithurai"
@@ -127,7 +134,7 @@
         }
     ],
     "wof:id":421198679,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Valvedditturai",
     "wof:parent_id":1092067125,
     "wof:placetype":"locality",

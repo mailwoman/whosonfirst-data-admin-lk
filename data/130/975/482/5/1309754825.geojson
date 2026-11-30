@@ -26,6 +26,12 @@
     "lbl:bbox":"80.4285,7.1719,80.4685,7.2119",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8714549002283: \"8d818ab8-722f-4b4d-a78e-b0a61f6e12f3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1241927
+        "gn:id":1241927,
+        "ovtr:id":"8d818ab8-722f-4b4d-a78e-b0a61f6e12f3"
     },
     "wof:country":"LK",
     "wof:geomhash":"d38f6264f4093d29463e4f1db2fb860a",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1309754825,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalwane",
     "wof:parent_id":1092056717,
     "wof:placetype":"locality",

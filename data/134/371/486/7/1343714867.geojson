@@ -26,6 +26,12 @@
     "lbl:bbox":"79.9976,6.6084,80.0376,6.6484",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8058488746189: \"23d0c990-d520-4e7b-b5cc-e477e7367307\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1246184
+        "gn:id":1246184,
+        "ovtr:id":"23d0c990-d520-4e7b-b5cc-e477e7367307"
     },
     "wof:country":"LK",
     "wof:geomhash":"677899909864a848102da1c3c51f98ed",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343714867,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Galpata",
     "wof:parent_id":1092057971,
     "wof:placetype":"locality",

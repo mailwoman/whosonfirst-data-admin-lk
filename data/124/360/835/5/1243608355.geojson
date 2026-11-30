@@ -26,6 +26,12 @@
     "lbl:bbox":"80.5739,6.6024,80.6139,6.6424",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8365604279496: \"2a511756-d330-4c05-906f-69c08620b51d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1245043
+        "gn:id":1245043,
+        "ovtr:id":"2a511756-d330-4c05-906f-69c08620b51d"
     },
     "wof:country":"LK",
     "wof:geomhash":"a052e16bbb359b232b19f0f37184260a",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243608355,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Halli",
     "wof:parent_id":1092064505,
     "wof:placetype":"locality",

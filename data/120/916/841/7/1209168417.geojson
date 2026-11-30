@@ -26,6 +26,12 @@
     "lbl:bbox":"80.2783,7.0635,80.3183,7.1035",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8334989370370: \"6a8225b8-d66c-4aa1-85b8-7ad2caff6f63\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7544359
+        "gn:id":7544359,
+        "ovtr:id":"6a8225b8-d66c-4aa1-85b8-7ad2caff6f63"
     },
     "wof:country":"LK",
     "wof:geomhash":"3ac0b0fa5acfc50794d35305b5541e58",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209168417,
-    "wof:lastmodified":1566594915,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ranawitiya",
     "wof:parent_id":85632313,
     "wof:placetype":"locality",

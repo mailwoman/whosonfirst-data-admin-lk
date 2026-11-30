@@ -26,6 +26,12 @@
     "lbl:bbox":"81.5013,6.8829,81.5413,6.9229",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8983599940516: \"ad08877e-db88-42d9-85bd-1d43bc97729a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1239929
+        "gn:id":1239929,
+        "ovtr:id":"ad08877e-db88-42d9-85bd-1d43bc97729a"
     },
     "wof:country":"LK",
     "wof:geomhash":"3e3817f9c419f30696f2966bc92e9214",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1193191333,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kivuleyaya",
     "wof:parent_id":1092066203,
     "wof:placetype":"locality",

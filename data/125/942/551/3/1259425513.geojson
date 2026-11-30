@@ -26,6 +26,12 @@
     "lbl:bbox":"79.92,9.7015,79.96,9.7415",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8842336640275: \"23ff04b9-69d3-4846-9cc6-b9b0a0625fd9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1239861
+        "gn:id":1239861,
+        "ovtr:id":"23ff04b9-69d3-4846-9cc6-b9b0a0625fd9"
     },
     "wof:country":"LK",
     "wof:geomhash":"258123e9513e49cc314284d970f718f4",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259425513,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Koddaikkadu",
     "wof:parent_id":1092067255,
     "wof:placetype":"locality",

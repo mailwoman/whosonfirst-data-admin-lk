@@ -26,6 +26,12 @@
     "lbl:bbox":"80.3113,7.5404,80.3513,7.5804",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8358778353517: \"a2f032ad-31f7-4148-a7df-df5e74a0b3c5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1246401
+        "gn:id":1246401,
+        "ovtr:id":"a2f032ad-31f7-4148-a7df-df5e74a0b3c5"
     },
     "wof:country":"LK",
     "wof:geomhash":"7f29f7a630f47f2985404e55e149ab23",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1343621287,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kuda Galgomuwa",
     "wof:parent_id":1092062829,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"80.8442,6.9147,80.8842,6.9547",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8219068378600: \"4b9ba379-52c7-466d-b886-e4da4f02eee1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1241409
+        "gn:id":1241409,
+        "ovtr:id":"4b9ba379-52c7-466d-b886-e4da4f02eee1"
     },
     "wof:country":"LK",
     "wof:geomhash":"d36e587d27e5b03097322a3d62e504a9",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293936931,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karagahaulpota",
     "wof:parent_id":1092067051,
     "wof:placetype":"locality",

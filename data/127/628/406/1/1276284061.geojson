@@ -26,6 +26,12 @@
     "lbl:bbox":"80.0262,6.6796,80.0662,6.7196",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8312384805987: \"3d671a0e-1503-43d5-bda5-66ad6db0ac64\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1226563
+        "gn:id":1226563,
+        "ovtr:id":"3d671a0e-1503-43d5-bda5-66ad6db0ac64"
     },
     "wof:country":"LK",
     "wof:geomhash":"ec44b3420ddc7c9b3e3a63224a968b47",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276284061,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tibbotugoda",
     "wof:parent_id":1092063295,
     "wof:placetype":"locality",

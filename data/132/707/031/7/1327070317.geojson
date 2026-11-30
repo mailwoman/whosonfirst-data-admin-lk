@@ -26,6 +26,12 @@
     "lbl:bbox":"80.1138,7.0385,80.1538,7.0785",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8641851419020: \"eb18d108-14e7-4452-9048-914c86842c14\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1236956
+        "gn:id":1236956,
+        "ovtr:id":"eb18d108-14e7-4452-9048-914c86842c14"
     },
     "wof:country":"LK",
     "wof:geomhash":"09783dce5b227ff9562734fe50f6b483",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1327070317,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mahaloluwa",
     "wof:parent_id":1092058055,
     "wof:placetype":"locality",

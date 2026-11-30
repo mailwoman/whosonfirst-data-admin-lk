@@ -26,6 +26,12 @@
     "lbl:bbox":"80.84667,7.83,80.88667,7.87",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8577526386858: \"066ccca6-2777-44a8-988f-ae2b1770ac8c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1250802
+        "gn:id":1250802,
+        "ovtr:id":"066ccca6-2777-44a8-988f-ae2b1770ac8c"
     },
     "wof:country":"LK",
     "wof:geomhash":"1729508673d4865b268bca9ff8ab0983",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209561761,
-    "wof:lastmodified":1566594904,
+    "wof:lastmodified":1796066469,
     "wof:name":"Attanakadawala",
     "wof:parent_id":85632313,
     "wof:placetype":"locality",

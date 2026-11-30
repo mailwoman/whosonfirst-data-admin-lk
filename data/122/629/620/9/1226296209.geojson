@@ -26,6 +26,12 @@
     "lbl:bbox":"81.0724,7.1537,81.1124,7.1937",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8739851955873: \"dc4c277e-2606-4179-acb7-e2288cf4d5e4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1247944
+        "gn:id":1247944,
+        "ovtr:id":"dc4c277e-2606-4179-acb7-e2288cf4d5e4"
     },
     "wof:country":"LK",
     "wof:geomhash":"62c36e258137a39fd4bb604d9a634f61",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226296209,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dikyaya",
     "wof:parent_id":1092065929,
     "wof:placetype":"locality",

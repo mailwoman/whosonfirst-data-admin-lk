@@ -26,6 +26,12 @@
     "lbl:bbox":"79.8836,6.9078,79.9236,6.9478",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8220165218774: \"61b8bb18-6b8a-49bc-8320-3c0e65f9593d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1245302
+        "gn:id":1245302,
+        "ovtr:id":"61b8bb18-6b8a-49bc-8320-3c0e65f9593d"
     },
     "wof:country":"LK",
     "wof:geomhash":"e47d642f814393ffe35b5612b3a72a9e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1260019925,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gotatuwa",
     "wof:parent_id":1092061133,
     "wof:placetype":"locality",

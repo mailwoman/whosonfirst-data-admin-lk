@@ -26,6 +26,12 @@
     "lbl:bbox":"80.2427,8.472,80.2827,8.512",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8073174466747: \"5c84ef08-f986-4efa-a8e5-6a0874df1cc7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7440385
+        "gn:id":7440385,
+        "ovtr:id":"5c84ef08-f986-4efa-a8e5-6a0874df1cc7"
     },
     "wof:country":"LK",
     "wof:geomhash":"08a4d75d0ed858569d43965d13eccf68",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343407909,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tuppitiyawa",
     "wof:parent_id":1092062291,
     "wof:placetype":"locality",

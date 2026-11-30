@@ -26,6 +26,12 @@
     "lbl:bbox":"80.6176,7.1731,80.6576,7.2131",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8653634601521: \"37de4242-03a2-4d4c-a64b-f5940b128f43\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7435322
+        "gn:id":7435322,
+        "ovtr:id":"37de4242-03a2-4d4c-a64b-f5940b128f43"
     },
     "wof:country":"LK",
     "wof:geomhash":"1201fd604903a086bbd145bc888149d9",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1260030531,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nillamba",
     "wof:parent_id":1092058013,
     "wof:placetype":"locality",

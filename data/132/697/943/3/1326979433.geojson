@@ -26,6 +26,12 @@
     "lbl:bbox":"79.829,7.8,79.869,7.84",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8900230979957: \"4c802795-6622-4de4-a114-35a8fcef7413\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1241147
+        "gn:id":1241147,
+        "ovtr:id":"4c802795-6622-4de4-a114-35a8fcef7413"
     },
     "wof:country":"LK",
     "wof:geomhash":"36344c77bac369dcd0fadb7c7746f26a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326979433,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karuwalabadda",
     "wof:parent_id":1092063613,
     "wof:placetype":"locality",

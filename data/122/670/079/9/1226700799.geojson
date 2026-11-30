@@ -26,6 +26,12 @@
     "lbl:bbox":"80.646,7.0592,80.686,7.0992",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8109604373105: \"63d99504-4fb5-4fc7-b4fa-0dcd51bfd7f9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7435650
+        "gn:id":7435650,
+        "ovtr:id":"63d99504-4fb5-4fc7-b4fa-0dcd51bfd7f9"
     },
     "wof:country":"LK",
     "wof:geomhash":"ae97d977bbcbd4d34328e393c35a2301",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226700799,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Katukitula",
     "wof:parent_id":1092061445,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"80.3487,6.7025,80.3887,6.7425",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8982743149740: \"5a95bccd-23cc-4813-8baf-73d7bbc4d33c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1251379
+        "gn:id":1251379,
+        "ovtr:id":"5a95bccd-23cc-4813-8baf-73d7bbc4d33c"
     },
     "wof:country":"LK",
     "wof:geomhash":"1a9d875cc22b7dd8b7f39d6dc4fcc428",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1192977619,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Amuthagoda",
     "wof:parent_id":1092061795,
     "wof:placetype":"locality",

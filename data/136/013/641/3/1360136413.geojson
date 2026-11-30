@@ -26,6 +26,12 @@
     "lbl:bbox":"81.78,7.46333,81.82,7.50333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8256281440594: \"52df0ec4-792f-4b14-9146-607d46ad67ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -33,7 +39,8 @@
     "wof:belongsto":[],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1239859
+        "gn:id":1239859,
+        "ovtr:id":"52df0ec4-792f-4b14-9146-607d46ad67ad"
     },
     "wof:country":"LK",
     "wof:geomhash":"61eb84eb727f81b2ed1f82713935066b",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1360136413,
-    "wof:lastmodified":1566595238,
+    "wof:lastmodified":1796066469,
     "wof:name":"Koddaikkallar",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

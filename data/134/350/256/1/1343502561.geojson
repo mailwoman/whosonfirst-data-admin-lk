@@ -26,6 +26,12 @@
     "lbl:bbox":"80.3602,7.221,80.4002,7.261",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8875537289895: \"0c6315c9-56c3-416c-aea1-6ae8fd3dc2f9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1225981
+        "gn:id":1225981,
+        "ovtr:id":"0c6315c9-56c3-416c-aea1-6ae8fd3dc2f9"
     },
     "wof:country":"LK",
     "wof:geomhash":"c4cee480ea6ab705870d9d8f9eb38896",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1343502561,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Udamulla",
     "wof:parent_id":890455861,
     "wof:placetype":"locality",

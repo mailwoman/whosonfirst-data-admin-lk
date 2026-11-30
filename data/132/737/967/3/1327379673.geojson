@@ -26,6 +26,12 @@
     "lbl:bbox":"80.3032,7.4532,80.3432,7.4932",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8206394254293: \"f9421fb3-c401-4a39-a53b-ac1bc1d02d66\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1250372
+        "gn:id":1250372,
+        "ovtr:id":"f9421fb3-c401-4a39-a53b-ac1bc1d02d66"
     },
     "wof:country":"LK",
     "wof:geomhash":"c2054c1c556e225acbd458041901e267",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1327379673,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bamunawala",
     "wof:parent_id":1092061649,
     "wof:placetype":"locality",

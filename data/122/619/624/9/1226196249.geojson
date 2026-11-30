@@ -26,6 +26,12 @@
     "lbl:bbox":"80.0686,6.1472,80.1086,6.1872",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8494298827799: \"af617e5c-c543-4490-ac24-52c0e736e312\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1226850
+        "gn:id":1226850,
+        "ovtr:id":"af617e5c-c543-4490-ac24-52c0e736e312"
     },
     "wof:country":"LK",
     "wof:geomhash":"5cf53a2e9b95ba86e13dbdfad938a53e",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226196249,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Telwatta",
     "wof:parent_id":1092059311,
     "wof:placetype":"locality",

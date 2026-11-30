@@ -26,6 +26,12 @@
     "lbl:bbox":"80.08,9.13,80.12,9.17",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8202540785412: \"6fd53f94-8db5-45ce-8c38-3df7159be14b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1234310
+        "gn:id":1234310,
+        "ovtr:id":"6fd53f94-8db5-45ce-8c38-3df7159be14b"
     },
     "wof:country":"LK",
     "wof:geomhash":"6af23d84df0a8fd3817ff4214a5ae015",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1225883149,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mundampiddi",
     "wof:parent_id":1092062755,
     "wof:placetype":"locality",

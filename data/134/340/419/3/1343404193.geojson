@@ -26,6 +26,12 @@
     "lbl:bbox":"81.58,7.33,81.62,7.37",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8479348870817: \"5f5f8481-a8fe-498b-b261-bbd5042d5652\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1246597
+        "gn:id":1246597,
+        "ovtr:id":"5f5f8481-a8fe-498b-b261-bbd5042d5652"
     },
     "wof:country":"LK",
     "wof:geomhash":"c13187a9c0d354af5e11b59130168f38",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343404193,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Galahitiyagoda",
     "wof:parent_id":1092066997,
     "wof:placetype":"locality",

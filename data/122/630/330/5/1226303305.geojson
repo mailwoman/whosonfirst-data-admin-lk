@@ -27,6 +27,12 @@
     "lbl:bbox":"80.93,8.03,80.97,8.07",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8549056748253: \"cdb8480b-3e86-4fd6-bb57-e6cc07853325\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1225593
+        "gn:id":1225593,
+        "ovtr:id":"cdb8480b-3e86-4fd6-bb57-e6cc07853325"
     },
     "wof:country":"LK",
     "wof:geomhash":"5fc67f8221fce8c0aa97da235c731650",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1226303305,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ulpothwewa",
     "wof:parent_id":1092059355,
     "wof:placetype":"locality",

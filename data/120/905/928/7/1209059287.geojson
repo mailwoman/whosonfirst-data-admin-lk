@@ -26,6 +26,12 @@
     "lbl:bbox":"79.8853,6.8981,79.9253,6.9381",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8053089875602: \"27cc9d00-50fa-4ae3-85d7-6ef029e91701\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7545333
+        "gn:id":7545333,
+        "ovtr:id":"27cc9d00-50fa-4ae3-85d7-6ef029e91701"
     },
     "wof:country":"LK",
     "wof:geomhash":"355f67afd182b09417059e6606b219ce",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209059287,
-    "wof:lastmodified":1566594910,
+    "wof:lastmodified":1796066469,
     "wof:name":"Madinnagoda",
     "wof:parent_id":85632313,
     "wof:placetype":"locality",

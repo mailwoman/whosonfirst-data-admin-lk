@@ -26,6 +26,12 @@
     "lbl:bbox":"79.9731,6.9353,80.0131,6.9753",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8535039383441: \"dc5a2eec-fc5d-49ed-9718-73c2d1f3e5f7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7545299
+        "gn:id":7545299,
+        "ovtr:id":"dc5a2eec-fc5d-49ed-9718-73c2d1f3e5f7"
     },
     "wof:country":"LK",
     "wof:geomhash":"858b504659c68c9d2b26410720110d0b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226690115,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kottunna",
     "wof:parent_id":1092057163,
     "wof:placetype":"locality",

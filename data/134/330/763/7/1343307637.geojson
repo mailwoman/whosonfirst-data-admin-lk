@@ -26,6 +26,12 @@
     "lbl:bbox":"80.3089,7.5065,80.3489,7.5465",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8307825683768: \"87c5e658-a733-42d6-91d8-7611400a14e6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1230608
+        "gn:id":1230608,
+        "ovtr:id":"87c5e658-a733-42d6-91d8-7611400a14e6"
     },
     "wof:country":"LK",
     "wof:geomhash":"9278351dbcb3c6750ccf008d69007a08",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343307637,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pellandeniya",
     "wof:parent_id":1092062829,
     "wof:placetype":"locality",

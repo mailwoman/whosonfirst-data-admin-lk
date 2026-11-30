@@ -26,6 +26,12 @@
     "lbl:bbox":"80.1842,6.1218,80.2242,6.1618",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8372139647937: \"b83f49cd-cf4a-4078-a060-d8ac9ac3c522\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1230222
+        "gn:id":1230222,
+        "ovtr:id":"b83f49cd-cf4a-4078-a060-d8ac9ac3c522"
     },
     "wof:country":"LK",
     "wof:geomhash":"d8275f4f4db06428c2408bd7f3f19026",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209760873,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pillagoda",
     "wof:parent_id":1092056807,
     "wof:placetype":"locality",

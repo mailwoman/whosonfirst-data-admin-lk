@@ -26,6 +26,12 @@
     "lbl:bbox":"79.9674,7.639,80.0074,7.679",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8494374739818: \"ff9fd397-3564-40aa-a7b1-00a06b4cf86e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1229229
+        "gn:id":1229229,
+        "ovtr:id":"ff9fd397-3564-40aa-a7b1-00a06b4cf86e"
     },
     "wof:country":"LK",
     "wof:geomhash":"d9a1d5cd6a9415db095e7d8eb7acbb9c",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209474623,
-    "wof:lastmodified":1566594845,
+    "wof:lastmodified":1796066469,
     "wof:name":"Puwakgahakadawela",
     "wof:parent_id":85632313,
     "wof:placetype":"locality",

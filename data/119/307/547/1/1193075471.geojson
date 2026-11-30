@@ -26,6 +26,12 @@
     "lbl:bbox":"80.3524,9.6311,80.3924,9.6711",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8269850740592: \"00057fc6-79e3-4fac-b6a5-878351261d6c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1249181
+        "gn:id":1249181,
+        "ovtr:id":"00057fc6-79e3-4fac-b6a5-878351261d6c"
     },
     "wof:country":"LK",
     "wof:geomhash":"e1337d80c471292493bf61ac11f8821d",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1193075471,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chempiyanpattu",
     "wof:parent_id":1092067071,
     "wof:placetype":"locality",

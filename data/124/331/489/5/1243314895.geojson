@@ -26,6 +26,12 @@
     "lbl:bbox":"79.8658,9.637,79.9058,9.677",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8267113036194: \"36b39c43-6ecf-497a-b585-1362c47287f7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1228241
+        "gn:id":1228241,
+        "ovtr:id":"36b39c43-6ecf-497a-b585-1362c47287f7"
     },
     "wof:country":"LK",
     "wof:geomhash":"bb548aa3e7c46db05c3ffd43f47b017d",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243314895,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saravanal",
     "wof:parent_id":1092059807,
     "wof:placetype":"locality",

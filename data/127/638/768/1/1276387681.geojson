@@ -26,6 +26,12 @@
     "lbl:bbox":"80.4279,7.4122,80.4679,7.4522",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8658604049570: \"93a53a35-9a02-4719-9915-e06f4c38f90f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1235731
+        "gn:id":1235731,
+        "ovtr:id":"93a53a35-9a02-4719-9915-e06f4c38f90f"
     },
     "wof:country":"LK",
     "wof:geomhash":"f607fd707e36b856470bfea575d13807",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1276387681,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mawatagama",
     "wof:parent_id":1092063021,
     "wof:placetype":"locality",

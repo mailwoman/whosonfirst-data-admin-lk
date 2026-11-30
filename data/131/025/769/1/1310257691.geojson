@@ -26,6 +26,12 @@
     "lbl:bbox":"79.9498,6.7842,79.9898,6.8242",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8935116593656: \"10217a05-cf66-4f24-b429-6f41f1c6fa19\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1240192
+        "gn:id":1240192,
+        "ovtr:id":"10217a05-cf66-4f24-b429-6f41f1c6fa19"
     },
     "wof:country":"LK",
     "wof:geomhash":"bf884580368a64346dcd0df57099472b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310257691,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kirigam Pamunuwa",
     "wof:parent_id":1092059399,
     "wof:placetype":"locality",

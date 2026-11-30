@@ -26,6 +26,12 @@
     "lbl:bbox":"80.9101,6.9904,80.9501,7.0304",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8289740616076: \"9cef84be-a33f-4f19-af01-a670d05e6db6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1243168
+        "gn:id":1243168,
+        "ovtr:id":"9cef84be-a33f-4f19-af01-a670d05e6db6"
     },
     "wof:country":"LK",
     "wof:geomhash":"408a6955f92f4363cd8b448e776a244e",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1260342025,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ilukwela",
     "wof:parent_id":1092067051,
     "wof:placetype":"locality",

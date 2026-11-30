@@ -26,6 +26,12 @@
     "lbl:bbox":"80.2427,7.043,80.2827,7.083",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8555747396756: \"6e932c17-6ca3-4e86-a4b7-06ca34ba6eab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7544387
+        "gn:id":7544387,
+        "ovtr:id":"6e932c17-6ca3-4e86-a4b7-06ca34ba6eab"
     },
     "wof:country":"LK",
     "wof:geomhash":"476f3eb5e92c5e160362ff86f3dd193a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310154461,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mudugomuwa",
     "wof:parent_id":1092065993,
     "wof:placetype":"locality",

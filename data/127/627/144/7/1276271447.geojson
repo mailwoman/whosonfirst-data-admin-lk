@@ -26,6 +26,12 @@
     "lbl:bbox":"80.24379,6.94472,80.28379,6.98472",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8360337277324: \"54943b37-e1ed-4e74-8b98-3f0a6925b0f6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1225337
+        "gn:id":1225337,
+        "ovtr:id":"54943b37-e1ed-4e74-8b98-3f0a6925b0f6"
     },
     "wof:country":"LK",
     "wof:geomhash":"5abcb0b3ce6e43058f9f709c9858c98b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276271447,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Urupelewwa",
     "wof:parent_id":1092057621,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"80.7237,7.1474,80.7637,7.1874",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8671122648233: \"ce595e31-1c53-4e5b-ad45-b7e5b62b9fc7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8355453
+        "gn:id":8355453,
+        "ovtr:id":"ce595e31-1c53-4e5b-ad45-b7e5b62b9fc7"
     },
     "wof:country":"LK",
     "wof:geomhash":"a93e5d02979b71bb29355cb43868961f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343808691,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Unantenna",
     "wof:parent_id":1092059139,
     "wof:placetype":"locality",

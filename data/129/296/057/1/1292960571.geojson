@@ -26,6 +26,12 @@
     "lbl:bbox":"80.361,7.9735,80.401,8.0135",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8137927122189: \"ffd27e13-e82a-44c9-8072-ef03e6ca46b0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1238765
+        "gn:id":1238765,
+        "ovtr:id":"ffd27e13-e82a-44c9-8072-ef03e6ca46b0"
     },
     "wof:country":"LK",
     "wof:geomhash":"b11b534f82fceeb82b2add2ecc1347d3",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1292960571,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kudakatnoruwa",
     "wof:parent_id":1092058131,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"80.18,9.78,80.22,9.82",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8965157232122: \"b6c57946-7f69-4948-bd4a-96ddb4b45673\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,6 +49,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1233310,
+        "ovtr:id":"b6c57946-7f69-4948-bd4a-96ddb4b45673",
         "wk:page":"Nelliady"
     },
     "wof:country":"LK",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243592673,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nelliady",
     "wof:parent_id":1092067125,
     "wof:placetype":"locality",

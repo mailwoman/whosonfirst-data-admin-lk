@@ -26,6 +26,12 @@
     "lbl:bbox":"80.6329,6.4261,80.6729,6.4661",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8492580932233: \"6427d256-f7d7-48df-9f53-f848abffd97a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1228896
+        "gn:id":1228896,
+        "ovtr:id":"6427d256-f7d7-48df-9f53-f848abffd97a"
     },
     "wof:country":"LK",
     "wof:geomhash":"e9c9bca6d53d4a4f35cb55a024700c0c",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293538315,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ranhotikanda",
     "wof:parent_id":1092061085,
     "wof:placetype":"locality",

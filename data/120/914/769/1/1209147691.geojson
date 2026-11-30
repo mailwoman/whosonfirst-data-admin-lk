@@ -26,6 +26,12 @@
     "lbl:bbox":"80.7471,9.1986,80.7871,9.2386",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8417497746543: \"d2debb53-e51f-40bc-8d0c-48012f1fd7b1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1234356
+        "gn:id":1234356,
+        "ovtr:id":"d2debb53-e51f-40bc-8d0c-48012f1fd7b1"
     },
     "wof:country":"LK",
     "wof:geomhash":"39e872cc49436357d97c3b2efc465dea",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209147691,
-    "wof:lastmodified":1566594868,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mulliyavalai",
     "wof:parent_id":85632313,
     "wof:placetype":"locality",

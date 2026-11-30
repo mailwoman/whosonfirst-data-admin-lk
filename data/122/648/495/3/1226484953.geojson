@@ -26,6 +26,12 @@
     "lbl:bbox":"80.6775,9.2317,80.7175,9.2717",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8560135570958: \"d9c5a08e-a30b-48d8-b7a4-636b01cb2055\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1230119
+        "gn:id":1230119,
+        "ovtr:id":"d9c5a08e-a30b-48d8-b7a4-636b01cb2055"
     },
     "wof:country":"LK",
     "wof:geomhash":"3991672c87053fb603451459f7efb71a",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1226484953,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pirappuvedduvan",
     "wof:parent_id":1092065583,
     "wof:placetype":"locality",

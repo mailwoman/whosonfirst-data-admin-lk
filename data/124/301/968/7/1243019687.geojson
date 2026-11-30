@@ -26,6 +26,12 @@
     "lbl:bbox":"80.89667,9.03,80.93667,9.07",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8104273257424: \"6ca508ef-b4ee-4555-bf5a-a922f27e9194\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1239708
+        "gn:id":1239708,
+        "ovtr:id":"6ca508ef-b4ee-4555-bf5a-a922f27e9194"
     },
     "wof:country":"LK",
     "wof:geomhash":"bf26cd0333da121696b14b7c9b78c924",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1243019687,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kokkuttoduvai",
     "wof:parent_id":1092062793,
     "wof:placetype":"locality",

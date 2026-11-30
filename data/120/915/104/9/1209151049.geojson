@@ -26,6 +26,12 @@
     "lbl:bbox":"80.5314,8.9344,80.5714,8.9744",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8590781957645: \"d5009547-2c8a-49bf-ae30-6a9a549eb0ee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1231979
+        "gn:id":1231979,
+        "ovtr:id":"d5009547-2c8a-49bf-ae30-6a9a549eb0ee"
     },
     "wof:country":"LK",
     "wof:geomhash":"521d08a095bf703c7a93570a47e222a9",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209151049,
-    "wof:lastmodified":1566594837,
+    "wof:lastmodified":1796066469,
     "wof:name":"Palaiyavadi",
     "wof:parent_id":85632313,
     "wof:placetype":"locality",

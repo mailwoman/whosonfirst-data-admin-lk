@@ -26,6 +26,12 @@
     "lbl:bbox":"80.314,7.4418,80.354,7.4818",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8201124248988: \"a1d148f3-6495-4710-9d6c-8d99932ddb42\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7432539
+        "gn:id":7432539,
+        "ovtr:id":"a1d148f3-6495-4710-9d6c-8d99932ddb42"
     },
     "wof:country":"LK",
     "wof:geomhash":"696adde565062afade9cb4b0bd7fdbda",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1344116469,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nagollegadara",
     "wof:parent_id":1092061649,
     "wof:placetype":"locality",

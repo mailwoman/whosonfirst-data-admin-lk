@@ -26,6 +26,12 @@
     "lbl:bbox":"80.6188,6.1219,80.6588,6.1619",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8402148676495: \"fa380a2e-bf6d-454f-b3b1-8c46c314eb40\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1248136
+        "gn:id":1248136,
+        "ovtr:id":"fa380a2e-bf6d-454f-b3b1-8c46c314eb40"
     },
     "wof:country":"LK",
     "wof:geomhash":"d50680445fcbbea5fdeee73564e6171f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1360238757,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dewalegama",
     "wof:parent_id":1092063569,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"80.0266,6.5629,80.0666,6.6029",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8122756970842: \"d519d41b-3b0f-4d6f-ac7f-d647323e1fba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1226915
+        "gn:id":1226915,
+        "ovtr:id":"d519d41b-3b0f-4d6f-ac7f-d647323e1fba"
     },
     "wof:country":"LK",
     "wof:geomhash":"15d19b92509dbe46248f708b11f8a1a0",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293542355,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tebuwana",
     "wof:parent_id":1092057971,
     "wof:placetype":"locality",

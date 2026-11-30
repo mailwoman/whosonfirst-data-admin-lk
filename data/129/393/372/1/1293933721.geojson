@@ -27,6 +27,12 @@
     "lbl:bbox":"81.08,8.04667,81.12,8.08667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8507448459524: \"20889a91-c57e-4dcb-a099-1d56d774a75a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1227536
+        "gn:id":1227536,
+        "ovtr:id":"20889a91-c57e-4dcb-a099-1d56d774a75a"
     },
     "wof:country":"LK",
     "wof:geomhash":"a07db7b2d0152705fae539539c301c38",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293933721,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sungawila",
     "wof:parent_id":1092061853,
     "wof:placetype":"locality",

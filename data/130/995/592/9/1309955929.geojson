@@ -26,6 +26,12 @@
     "lbl:bbox":"80.9265,8.1416,80.9665,8.1816",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8829532217414: \"a407082d-b8e8-405b-b8ef-95b1c03e83e6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7442163
+        "gn:id":7442163,
+        "ovtr:id":"a407082d-b8e8-405b-b8ef-95b1c03e83e6"
     },
     "wof:country":"LK",
     "wof:geomhash":"2768dfa14f5d7637d1e29964744f360b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1309955929,
-    "wof:lastmodified":1795802560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tissapura",
     "wof:parent_id":1092063181,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"80.66333,7.83,80.70333,7.87",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8131341205349: \"389b2aa9-3737-41be-88af-c43e4e3cf24a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,6 +45,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1222951,
+        "ovtr:id":"389b2aa9-3737-41be-88af-c43e4e3cf24a",
         "wk:page":"Yakkuragala"
     },
     "wof:country":"LK",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1209057105,
-    "wof:lastmodified":1566594910,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yakkuragala",
     "wof:parent_id":85632313,
     "wof:placetype":"locality",
